@@ -1,0 +1,20 @@
+{
+  "model_name": "Logistic Regression",
+  "model_version": "v3.0.0-phase3",
+  "trained_at": "2026-07-28T13:01:51.273227",
+  "random_seed": 42,
+  "dataset_info": {
+    "num_samples": 1000,
+    "train_samples": 700,
+    "validation_samples": 150,
+    "test_samples": 150,
+    "synthetic_notice": "Prototype model trained on synthetic dataset (N=1,000 samples, Seed=42). Notice: Prototype model trained on synthetic data. Does not represent real-world employment probability guarantee."
+  },
+  "performance_summary": {
+    "test_accuracy": 0.94,
+    "test_precision": 0.9346,
+    "test_recall": 0.9804,
+    "test_f1_score": 0.9569,
+    "test_roc_auc": 0.9901
+  }
+}

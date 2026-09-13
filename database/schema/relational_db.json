@@ -1,0 +1,1655 @@
+{
+  "users": [
+    {
+      "id": "usr_101",
+      "email": "alex.johnson@university.edu",
+      "passwordHash": "scrypt$hash$demo",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-01T00:00:00.000Z",
+      "updatedAt": "2026-07-26T15:36:56.670Z"
+    },
+    {
+      "id": "usr_1785080189487_hh3c",
+      "email": "test.sec.1785080189389@university.edu",
+      "passwordHash": "$2b$10$nhXxJUZFLP1mrDjEcpixIe7B0DwbBgg.anZOSk9qWHsQ2OnUev7xG",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-26T15:36:29.487Z"
+    },
+    {
+      "id": "usr_1785080218578_5jak",
+      "email": "test.sec.1785080218475@university.edu",
+      "passwordHash": "$2b$10$yZUxek0l5YATxu0KcBEQge7VhViucPOq6YWflBsRvTLkFRUr./eVm",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-26T15:36:58.578Z"
+    },
+    {
+      "id": "usr_1785155462152_27gm",
+      "email": "test.sec.1785155462044@university.edu",
+      "passwordHash": "$2b$10$y7kh6kj2thZ1H91U2OvbjeQQ1i5RhSYRj2faCFzl4B4azHPrE77sG",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-27T12:31:02.152Z"
+    },
+    {
+      "id": "usr_1785155707824_1cte",
+      "email": "test.sec.1785155707723@university.edu",
+      "passwordHash": "$2b$10$kR8n2SifOSwgVGYUnpF7HOuDWwRLw1ZT1KDfSTLIGwuY23xIND8HO",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-27T12:35:07.824Z"
+    },
+    {
+      "id": "usr_1785243424658_427w",
+      "email": "backend.test.1785243424506@university.edu",
+      "passwordHash": "$2b$10$ckA7FHAy0SW3XeCs92TU8uPtm/pzL2XIhRiOxDt7mAd0dafwXkRHS",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T12:57:04.658Z"
+    },
+    {
+      "id": "usr_1785243472090_98fh",
+      "email": "backend.test.1785243471925@university.edu",
+      "passwordHash": "$2b$10$OMF9LnZZnEM/91460tr1OOdpAO2DjDwOakh7uqY2HYooZUvvA7nR6",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T12:57:52.090Z"
+    },
+    {
+      "id": "usr_1785243500481_hnlx",
+      "email": "backend.test.1785243500310@university.edu",
+      "passwordHash": "$2b$10$FJksi88dHCObbb8KLbs99ODJWENEEWgbrnLtfblc/NwXCKryIk2Y.",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T12:58:20.482Z"
+    },
+    {
+      "id": "usr_1785243512168_vec3",
+      "email": "test.sec.1785243512058@university.edu",
+      "passwordHash": "$2b$10$7NBw0qttYXd61.NX0fRcCe/fYLUGnleutFGJ8ENErnLB7klluC7vC",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T12:58:32.168Z"
+    },
+    {
+      "id": "usr_1785243597179_5n8i",
+      "email": "backend.test.1785243597026@university.edu",
+      "passwordHash": "$2b$10$peR7bJykObF/e.tdeTIYZOI2xsfbyceSiMFMldQ8RJbPjdDGABZfW",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T12:59:57.179Z"
+    },
+    {
+      "id": "usr_1785243705621_kb2m",
+      "email": "backend.test.1785243705441@university.edu",
+      "passwordHash": "$2b$10$rWm9p1nFAr6ruYduvW2EdO6nndHeWVwTp4qu6W1IanLhopvlBHsu.",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T13:01:45.621Z"
+    },
+    {
+      "id": "usr_1785243789732_h2hr",
+      "email": "backend.test.1785243789567@university.edu",
+      "passwordHash": "$2b$10$gv1NAiF7uho.mZjGS6E46OtDS4PZUYDIBo3yH4UXJae9aN1DmLG/W",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T13:03:09.732Z"
+    },
+    {
+      "id": "usr_1785245338819_31br",
+      "email": "backend.test.1785245338658@university.edu",
+      "passwordHash": "$2b$10$Gym61UBcx0KeyURdVfJZLuOzhbPypytWG6E.JZLSIMQYfATe9qbJ6",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T13:28:58.819Z"
+    },
+    {
+      "id": "usr_1785245349522_5vjs",
+      "email": "test.sec.1785245349420@university.edu",
+      "passwordHash": "$2b$10$CfwNo9yeVAlTIYeZc5PBfOy/lZZTSfqzvRVtAx.D.QpMA34xKogS2",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T13:29:09.523Z"
+    },
+    {
+      "id": "usr_1785245811414_fppq",
+      "email": "backend.test.1785245811275@university.edu",
+      "passwordHash": "$2b$10$RGpAuhnI9piuwjv7s1DGQOOwwyMmp9cQCgadVhXvf7DediU3LpADe",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T13:36:51.414Z"
+    },
+    {
+      "id": "usr_1785245846677_3gfa",
+      "email": "backend.test.1785245846508@university.edu",
+      "passwordHash": "$2b$10$64TH7C7d1Jj/M4og1/AtmOd5lLgbhz8FF6NQ/Qr1pgJXn1QNsTwPa",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-07-28T13:37:26.677Z"
+    },
+    {
+      "id": "usr_1785733079829_07ab",
+      "email": "backend.test.1785733079617@university.edu",
+      "passwordHash": "$2b$10$BQ6qYqLpzgu3zbN1AnV3xu2WQD0vbr9mWgbuDtNa.VId.Yl0wB/U.",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-08-03T04:57:59.829Z"
+    },
+    {
+      "id": "usr_1787819037200_f0my",
+      "email": "backend.test.1787819037010@university.edu",
+      "passwordHash": "$2b$10$M8CwkOJ0L24JF1vWCuEcpe.c8cFMQq1gNpBGtf.8gf1fKJiMSfboe",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-08-27T08:23:57.200Z"
+    },
+    {
+      "id": "usr_1787819324369_0pkw",
+      "email": "backend.test.1787819324157@university.edu",
+      "passwordHash": "$2b$10$RY26aN2oNw2J89i3pMfjGeLPWfI.fmjnuJt3b/yd1cMRAK4VfzlLe",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-08-27T08:28:44.369Z"
+    },
+    {
+      "id": "usr_1787819399877_2ppf",
+      "email": "backend.test.1787819399777@university.edu",
+      "passwordHash": "$2b$10$HOZt/713jOcTWDeD0HCrbu.axqFyBwwvTKxdzx1SqDw3uTKGYVbie",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-08-27T08:29:59.877Z"
+    },
+    {
+      "id": "usr_1787819627253_7abh",
+      "email": "backend.test.1787819627011@university.edu",
+      "passwordHash": "$2b$10$ZNG/yc3bvs5DjeRqOcnhmu8wu9Emd6isE.oskzYHlhV0peJV0PVAi",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-08-27T08:33:47.253Z"
+    },
+    {
+      "id": "usr_1787833222518_4jbc",
+      "email": "backend.test.1787833222367@university.edu",
+      "passwordHash": "$2b$10$KrM5wPt6W7K2mwEMxX5Hf.ZUgVKRULpu/b/oS8gjAscB7wNrak2NO",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-08-27T12:20:22.518Z"
+    },
+    {
+      "id": "usr_1787833664662_hhe2",
+      "email": "backend.test.1787833664559@university.edu",
+      "passwordHash": "$2b$10$1hK.zTpXGrtu30jDSSx6PO86X7ImIa/9Kp1w4jC3LtJMgiswcdale",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-08-27T12:27:44.662Z"
+    },
+    {
+      "id": "usr_1788583290259_d7wi",
+      "email": "backend.test.1788583290121@university.edu",
+      "passwordHash": "$2b$10$Dr7.1slel44iUJGpl2Ks9eGXfUrB7dTNqIzvnHs7pGgJ9ckVB7gPO",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-05T04:41:30.259Z"
+    },
+    {
+      "id": "usr_1788585799152_4086",
+      "email": "backend.test.1788585799042@university.edu",
+      "passwordHash": "$2b$10$rxJwkf7zFjt7kCulh3nTlOBsTFSBsBjks98SkvR/hiA7.msUUKGUm",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-05T05:23:19.152Z"
+    },
+    {
+      "id": "usr_1788587847704_ujx0",
+      "email": "backend.test.1788587847589@university.edu",
+      "passwordHash": "$2b$10$tCh3IzOGCYK.cZgcuA6B/ehDXgPyIz/2V6dv1ZqeWV2qmHvJvdOey",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-05T05:57:27.704Z"
+    },
+    {
+      "id": "usr_1788677312690_2r2n",
+      "email": "backend.test.1788677312441@university.edu",
+      "passwordHash": "$2b$10$0FrxwwON.6Et9ZIdZs7ugeoyVgcn1i9ckyvqy6bJNapGJjk06PNrS",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-06T06:48:32.690Z"
+    },
+    {
+      "id": "usr_1788698174310_sqvw",
+      "email": "backend.test.1788698174085@university.edu",
+      "passwordHash": "$2b$10$CLR8QodAMGOmYLGGc4wRQu./AgzcYD3L18cb.AYwUl6R7SE/Ywuum",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-06T12:36:14.310Z"
+    },
+    {
+      "id": "usr_1788698213644_itid",
+      "email": "backend.test.1788698213519@university.edu",
+      "passwordHash": "$2b$10$ICtSgQj0hHZuYVZSGIX1Qu6hI45nKOjbks3tdP.P3T0Pw8dEW5jDG",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-06T12:36:53.644Z"
+    },
+    {
+      "id": "usr_1788699325872_a651",
+      "email": "backend.test.1788699325757@university.edu",
+      "passwordHash": "$2b$10$/aUZUywtyaG7E06DDYQZW.k83pO3pZFKDS.UggKuT1EElfv6Q1L4a",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-06T12:55:25.872Z"
+    },
+    {
+      "id": "usr_1788699706601_0brw",
+      "email": "backend.test.1788699706354@university.edu",
+      "passwordHash": "$2b$10$yuQ.mIFYCevKLRt3PSi4wuLkn2IY7yywJqO6grw73GP0OOSEf50N.",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-06T13:01:46.601Z"
+    },
+    {
+      "id": "usr_1788700740007_uz8w",
+      "email": "backend.test.1788700739908@university.edu",
+      "passwordHash": "$2b$10$VtMz4X0Lp1khq0yz6vzOv.Msm5nrGDlAgliz2laiS8S1fMnZlhaQi",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-06T13:19:00.007Z"
+    },
+    {
+      "id": "usr_1789212900309_zyqc",
+      "email": "backend.test.1789212900184@university.edu",
+      "passwordHash": "$2b$10$.eREL46GY.PTufWObsZfsucIEzuc8Ftmx/25qWknznjCRcNUu.ij6",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-12T11:35:00.309Z"
+    },
+    {
+      "id": "usr_g_1789216799522_ryl2",
+      "email": "sriram.student@gmail.com",
+      "passwordHash": "OAUTH_GOOGLE_AUTHENTICATED",
+      "role": "student",
+      "provider": "google",
+      "googleId": "",
+      "isActive": true,
+      "createdAt": "2026-09-12T12:39:59.522Z"
+    },
+    {
+      "id": "usr_1789216806672_o5xv",
+      "email": "priya.patel@stanford.edu",
+      "passwordHash": "$2b$10$SLe5EBRd5siy5Dys5wXeMuZPwku9.8kbAdPj4NvA41TCoMD8k/5sW",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-12T12:40:06.672Z"
+    },
+    {
+      "id": "usr_1789217656870_5qz2",
+      "email": "bsriram.aids2025@citchennai.net",
+      "passwordHash": "$2b$10$aL5UZEDivG.gijjGm.VUsuD5ZLQ.Y9p78s07hfhHPhgAR8jhkA4ua",
+      "role": "student",
+      "isActive": true,
+      "createdAt": "2026-09-12T12:54:16.870Z"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "prof_101",
+      "userId": "usr_101",
+      "fullName": "Alex Johnson",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & AI",
+      "graduationYear": 2026,
+      "cgpa": 8.85,
+      "university": "Institute of Technology & Science",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns",
+        "Fintech Innovators"
+      ],
+      "expectedSalary": "$120,000 - $150,000",
+      "bio": "Updated test bio for phase 11",
+      "githubUrl": "https://github.com/alexjohnson",
+      "linkedinUrl": "https://linkedin.com/in/alexjohnson",
+      "updatedAt": "2026-07-26T15:36:56.671Z"
+    },
+    {
+      "id": "prof_1785080189487",
+      "userId": "usr_1785080189487_hh3c",
+      "fullName": "Security Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-26T15:36:29.487Z"
+    },
+    {
+      "id": "prof_1785080218578",
+      "userId": "usr_1785080218578_5jak",
+      "fullName": "Security Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-26T15:36:58.578Z"
+    },
+    {
+      "id": "prof_1785155462152",
+      "userId": "usr_1785155462152_27gm",
+      "fullName": "Security Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-27T12:31:02.153Z"
+    },
+    {
+      "id": "prof_1785155707824",
+      "userId": "usr_1785155707824_1cte",
+      "fullName": "Security Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-27T12:35:07.824Z"
+    },
+    {
+      "id": "prof_1785243424658",
+      "userId": "usr_1785243424658_427w",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T12:57:04.658Z"
+    },
+    {
+      "id": "prof_1785243472090",
+      "userId": "usr_1785243472090_98fh",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T12:57:52.090Z"
+    },
+    {
+      "id": "prof_1785243500482",
+      "userId": "usr_1785243500481_hnlx",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T12:58:20.482Z"
+    },
+    {
+      "id": "prof_1785243512168",
+      "userId": "usr_1785243512168_vec3",
+      "fullName": "Security Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T12:58:32.168Z"
+    },
+    {
+      "id": "prof_1785243597179",
+      "userId": "usr_1785243597179_5n8i",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T12:59:57.179Z"
+    },
+    {
+      "id": "prof_1785243705621",
+      "userId": "usr_1785243705621_kb2m",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T13:01:45.621Z"
+    },
+    {
+      "id": "prof_1785243789732",
+      "userId": "usr_1785243789732_h2hr",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T13:03:09.732Z"
+    },
+    {
+      "id": "prof_1785245338819",
+      "userId": "usr_1785245338819_31br",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T13:28:58.819Z"
+    },
+    {
+      "id": "prof_1785245349522",
+      "userId": "usr_1785245349522_5vjs",
+      "fullName": "Security Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T13:29:09.523Z"
+    },
+    {
+      "id": "prof_1785245811414",
+      "userId": "usr_1785245811414_fppq",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T13:36:51.414Z"
+    },
+    {
+      "id": "prof_1785245846677",
+      "userId": "usr_1785245846677_3gfa",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-07-28T13:37:26.677Z"
+    },
+    {
+      "id": "prof_1785733079829",
+      "userId": "usr_1785733079829_07ab",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-08-03T04:57:59.829Z"
+    },
+    {
+      "id": "prof_1787819037200",
+      "userId": "usr_1787819037200_f0my",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-08-27T08:23:57.200Z"
+    },
+    {
+      "id": "prof_1787819324369",
+      "userId": "usr_1787819324369_0pkw",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-08-27T08:28:44.369Z"
+    },
+    {
+      "id": "prof_1787819399877",
+      "userId": "usr_1787819399877_2ppf",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-08-27T08:29:59.877Z"
+    },
+    {
+      "id": "prof_1787819627253",
+      "userId": "usr_1787819627253_7abh",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-08-27T08:33:47.253Z"
+    },
+    {
+      "id": "prof_1787833222518",
+      "userId": "usr_1787833222518_4jbc",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-08-27T12:20:22.518Z"
+    },
+    {
+      "id": "prof_1787833664662",
+      "userId": "usr_1787833664662_hhe2",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-08-27T12:27:44.662Z"
+    },
+    {
+      "id": "prof_1788583290259",
+      "userId": "usr_1788583290259_d7wi",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-05T04:41:30.259Z"
+    },
+    {
+      "id": "prof_1788585799152",
+      "userId": "usr_1788585799152_4086",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-05T05:23:19.152Z"
+    },
+    {
+      "id": "prof_1788587847704",
+      "userId": "usr_1788587847704_ujx0",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-05T05:57:27.704Z"
+    },
+    {
+      "id": "prof_1788677312690",
+      "userId": "usr_1788677312690_2r2n",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-06T06:48:32.690Z"
+    },
+    {
+      "id": "prof_1788698174310",
+      "userId": "usr_1788698174310_sqvw",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-06T12:36:14.310Z"
+    },
+    {
+      "id": "prof_1788698213644",
+      "userId": "usr_1788698213644_itid",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-06T12:36:53.644Z"
+    },
+    {
+      "id": "prof_1788699325872",
+      "userId": "usr_1788699325872_a651",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-06T12:55:25.872Z"
+    },
+    {
+      "id": "prof_1788699706601",
+      "userId": "usr_1788699706601_0brw",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-06T13:01:46.601Z"
+    },
+    {
+      "id": "prof_1788700740007",
+      "userId": "usr_1788700740007_uz8w",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-06T13:19:00.007Z"
+    },
+    {
+      "id": "prof_1789212900309",
+      "userId": "usr_1789212900309_zyqc",
+      "fullName": "Backend Test User",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & Engineering",
+      "graduationYear": 2026,
+      "cgpa": 8.5,
+      "university": "Institute of Technology",
+      "targetRoleId": "fullstack_developer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns"
+      ],
+      "expectedSalary": "$120,000",
+      "bio": "Enthusiastic computer science student preparing for tech interviews.",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "createdAt": "2026-09-12T11:35:00.309Z"
+    },
+    {
+      "id": "prof_g_1789216799522",
+      "userId": "usr_g_1789216799522_ryl2",
+      "fullName": "Sriram Raman",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Science in Computer Science & AI",
+      "university": "University School of Computing",
+      "graduationYear": 2026,
+      "createdAt": "2026-09-12T12:39:59.522Z"
+    },
+    {
+      "id": "prof_1789216806672",
+      "userId": "usr_1789216806672_o5xv",
+      "fullName": "Priya Patel",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "M.S. in Machine Learning",
+      "university": "Stanford University",
+      "graduationYear": 2026,
+      "skills": [],
+      "careerInterests": [],
+      "createdAt": "2026-09-12T12:40:06.672Z"
+    },
+    {
+      "id": "prof_1789217656870",
+      "userId": "usr_1789217656870_5qz2",
+      "fullName": "SRIRAM",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "artificial-intelligence-and-data-sciences ",
+      "university": "chennai Institute of Technology",
+      "graduationYear": 2027,
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "SQL"
+      ],
+      "careerInterests": [
+        "Machine Learning / AI Engineer"
+      ],
+      "createdAt": "2026-09-12T12:54:16.870Z"
+    }
+  ],
+  "skills": [
+    {
+      "id": "s1",
+      "canonicalName": "javascript",
+      "displayName": "JavaScript & TypeScript",
+      "category": "frontend",
+      "description": "Core ES6+ web language"
+    },
+    {
+      "id": "s2",
+      "canonicalName": "react",
+      "displayName": "React.js",
+      "category": "frontend",
+      "description": "Frontend UI library"
+    },
+    {
+      "id": "s3",
+      "canonicalName": "nodejs",
+      "displayName": "Node.js & Express",
+      "category": "backend",
+      "description": "Server runtime"
+    },
+    {
+      "id": "s4",
+      "canonicalName": "python",
+      "displayName": "Python",
+      "category": "backend",
+      "description": "Backend & ML language"
+    },
+    {
+      "id": "s5",
+      "canonicalName": "postgresql",
+      "displayName": "PostgreSQL & Drizzle ORM",
+      "category": "database",
+      "description": "Relational database"
+    },
+    {
+      "id": "s6",
+      "canonicalName": "machine_learning",
+      "displayName": "Machine Learning (Scikit-Learn/XGBoost)",
+      "category": "ml_ai",
+      "description": "Predictive modeling"
+    },
+    {
+      "id": "s7",
+      "canonicalName": "system_design",
+      "displayName": "System Design & Distributed Systems",
+      "category": "backend",
+      "description": "Architecture & scalability"
+    },
+    {
+      "id": "s8",
+      "canonicalName": "docker",
+      "displayName": "Docker & Containers",
+      "category": "cloud_devops",
+      "description": "Containerization"
+    },
+    {
+      "id": "s9",
+      "canonicalName": "communication",
+      "displayName": "Technical Communication",
+      "category": "soft_skills",
+      "description": "Team collaboration"
+    },
+    {
+      "id": "s10",
+      "canonicalName": "dsa",
+      "displayName": "Data Structures & Algorithms",
+      "category": "soft_skills",
+      "description": "Problem solving"
+    }
+  ],
+  "userSkills": [
+    {
+      "id": "usk_1",
+      "userId": "usr_101",
+      "skillId": "s1",
+      "level": 10,
+      "verified": true,
+      "updatedAt": "2026-07-26T15:36:56.671Z"
+    },
+    {
+      "id": "usk_2",
+      "userId": "usr_101",
+      "skillId": "s2",
+      "level": 9,
+      "verified": true
+    },
+    {
+      "id": "usk_3",
+      "userId": "usr_101",
+      "skillId": "s3",
+      "level": 8,
+      "verified": true
+    },
+    {
+      "id": "usk_4",
+      "userId": "usr_101",
+      "skillId": "s4",
+      "level": 8,
+      "verified": true
+    },
+    {
+      "id": "usk_5",
+      "userId": "usr_101",
+      "skillId": "s5",
+      "level": 7,
+      "verified": true
+    },
+    {
+      "id": "usk_6",
+      "userId": "usr_101",
+      "skillId": "s6",
+      "level": 6,
+      "verified": false
+    },
+    {
+      "id": "usk_7",
+      "userId": "usr_101",
+      "skillId": "s7",
+      "level": 5,
+      "verified": false
+    },
+    {
+      "id": "usk_8",
+      "userId": "usr_101",
+      "skillId": "s8",
+      "level": 6,
+      "verified": false
+    }
+  ],
+  "roles": [
+    {
+      "id": "fullstack_developer",
+      "roleName": "Full Stack Developer",
+      "category": "Engineering",
+      "description": "End-to-end web engineering"
+    },
+    {
+      "id": "backend_engineer",
+      "roleName": "Backend Engineer",
+      "category": "Engineering",
+      "description": "Scalable cloud backends"
+    },
+    {
+      "id": "ml_engineer",
+      "roleName": "Machine Learning Engineer",
+      "category": "AI & Data Science",
+      "description": "Production AI models"
+    }
+  ],
+  "roleSkills": [
+    {
+      "id": "rsk_1",
+      "roleId": "fullstack_developer",
+      "skillId": "s1",
+      "requiredLevel": 9,
+      "isCritical": true,
+      "weight": 1.2
+    },
+    {
+      "id": "rsk_2",
+      "roleId": "fullstack_developer",
+      "skillId": "s2",
+      "requiredLevel": 8,
+      "isCritical": true,
+      "weight": 1
+    },
+    {
+      "id": "rsk_3",
+      "roleId": "fullstack_developer",
+      "skillId": "s3",
+      "requiredLevel": 8,
+      "isCritical": true,
+      "weight": 1
+    },
+    {
+      "id": "rsk_4",
+      "roleId": "fullstack_developer",
+      "skillId": "s5",
+      "requiredLevel": 7,
+      "isCritical": false,
+      "weight": 0.8
+    }
+  ],
+  "resumes": [],
+  "resumeAnalyses": [],
+  "projects": [
+    {
+      "id": "proj_1785080216672",
+      "userId": "usr_101",
+      "name": "PostgreSQL Relational Storage Engine",
+      "category": "Database Architecture",
+      "priority": "high",
+      "description": "High-performance PostgreSQL data pipeline for AI career analytics.",
+      "techStack": [
+        "PostgreSQL",
+        "TypeScript",
+        "Drizzle ORM",
+        "Express"
+      ],
+      "progress": 100,
+      "budget": "$3,000",
+      "timelineDeadline": "Q4 2026",
+      "createdAt": "2026-07-26T15:36:56.672Z",
+      "updatedAt": "2026-07-26T15:36:56.672Z"
+    },
+    {
+      "id": "proj_1785079850554",
+      "userId": "usr_101",
+      "name": "PostgreSQL Relational Storage Engine",
+      "category": "Database Architecture",
+      "priority": "high",
+      "description": "High-performance PostgreSQL data pipeline for AI career analytics.",
+      "techStack": [
+        "PostgreSQL",
+        "TypeScript",
+        "Drizzle ORM",
+        "Express"
+      ],
+      "progress": 100,
+      "budget": "$3,000",
+      "timelineDeadline": "Q4 2026",
+      "createdAt": "2026-07-26T15:30:50.554Z",
+      "updatedAt": "2026-07-26T15:30:50.554Z"
+    },
+    {
+      "id": "proj_1785079835625",
+      "userId": "usr_101",
+      "name": "PostgreSQL Relational Storage Engine",
+      "category": "Database Architecture",
+      "priority": "high",
+      "description": "High-performance PostgreSQL data pipeline for AI career analytics.",
+      "techStack": [
+        "PostgreSQL",
+        "TypeScript",
+        "Drizzle ORM",
+        "Express"
+      ],
+      "progress": 100,
+      "budget": "$3,000",
+      "timelineDeadline": "Q4 2026",
+      "createdAt": "2026-07-26T15:30:35.625Z",
+      "updatedAt": "2026-07-26T15:30:35.625Z"
+    },
+    {
+      "id": "proj_1785079810069",
+      "userId": "usr_101",
+      "name": "PostgreSQL Relational Storage Engine",
+      "category": "Database Architecture",
+      "priority": "high",
+      "description": "High-performance PostgreSQL data pipeline for AI career analytics.",
+      "techStack": [
+        "PostgreSQL",
+        "TypeScript",
+        "Drizzle ORM",
+        "Express"
+      ],
+      "progress": 100,
+      "budget": "$3,000",
+      "timelineDeadline": "Q4 2026",
+      "createdAt": "2026-07-26T15:30:10.069Z",
+      "updatedAt": "2026-07-26T15:30:10.069Z"
+    },
+    {
+      "id": "proj_1",
+      "userId": "usr_101",
+      "name": "CareerPilot AI Operating System",
+      "category": "AI & Full Stack",
+      "priority": "high",
+      "description": "Intelligent career intelligence platform with placement readiness ML prediction, skill gap analyzer, and interactive 2D core.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Express",
+        "Gemini AI"
+      ],
+      "githubUrl": "https://github.com/alexjohnson/careerpilot-ai",
+      "liveUrl": "https://careerpilot.dev",
+      "progress": 92,
+      "budget": "$5,000",
+      "timelineDeadline": "Q4 2026",
+      "createdAt": "2026-07-01T00:00:00.000Z"
+    },
+    {
+      "id": "proj_2",
+      "userId": "usr_101",
+      "name": "Distributed Cloud Log Engine",
+      "category": "Backend & Infrastructure",
+      "priority": "medium",
+      "description": "High-throughput asynchronous logging framework with real-time SSE streaming and disk buffer flush controls.",
+      "techStack": [
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "Redis",
+        "Express"
+      ],
+      "githubUrl": "https://github.com/alexjohnson/cloud-log-engine",
+      "progress": 78,
+      "budget": "$2,500",
+      "timelineDeadline": "Q3 2026",
+      "createdAt": "2026-06-15T00:00:00.000Z"
+    }
+  ],
+  "projectSkills": [
+    {
+      "id": "psk_1",
+      "projectId": "proj_1",
+      "skillId": "s1"
+    },
+    {
+      "id": "psk_2",
+      "projectId": "proj_1",
+      "skillId": "s2"
+    },
+    {
+      "id": "psk_3",
+      "projectId": "proj_2",
+      "skillId": "s3"
+    },
+    {
+      "id": "psk_4",
+      "projectId": "proj_2",
+      "skillId": "s5"
+    }
+  ],
+  "skillGaps": [],
+  "roadmaps": [],
+  "roadmapItems": [],
+  "roadmapProgress": [],
+  "predictions": [
+    {
+      "id": "pred_1785080216672",
+      "userId": "usr_101",
+      "roleId": "fullstack_developer",
+      "prediction": 1,
+      "probability": 0.94,
+      "readinessBand": "High Placement Probability",
+      "modelName": "XGBoost Placement Classifier",
+      "modelVersion": "v3.0.0-phase11",
+      "featureInputs": {
+        "cgpa": 8.85,
+        "dsa_level": 8
+      },
+      "explanations": {
+        "method": "TreeSHAP"
+      },
+      "createdAt": "2026-07-26T15:36:56.672Z"
+    },
+    {
+      "id": "pred_1785079850555",
+      "userId": "usr_101",
+      "roleId": "fullstack_developer",
+      "prediction": 1,
+      "probability": 0.94,
+      "readinessBand": "High Placement Probability",
+      "modelName": "XGBoost Placement Classifier",
+      "modelVersion": "v3.0.0-phase11",
+      "featureInputs": {
+        "cgpa": 8.85,
+        "dsa_level": 8
+      },
+      "explanations": {
+        "method": "TreeSHAP"
+      },
+      "createdAt": "2026-07-26T15:30:50.555Z"
+    },
+    {
+      "id": "pred_1785079835625",
+      "userId": "usr_101",
+      "roleId": "fullstack_developer",
+      "prediction": 1,
+      "probability": 0.94,
+      "readinessBand": "High Placement Probability",
+      "modelName": "XGBoost Placement Classifier",
+      "modelVersion": "v3.0.0-phase11",
+      "featureInputs": {
+        "cgpa": 8.85,
+        "dsa_level": 8
+      },
+      "explanations": {
+        "method": "TreeSHAP"
+      },
+      "createdAt": "2026-07-26T15:30:35.625Z"
+    }
+  ],
+  "modelVersions": [
+    {
+      "id": "mv_1",
+      "modelName": "XGBoost Placement Classifier",
+      "version": "v3.0.0-phase10",
+      "accuracy": 0.94,
+      "precision": 0.93,
+      "recall": 0.95,
+      "f1Score": 0.94,
+      "isActive": true,
+      "trainedAt": "2026-07-25T12:00:00.000Z"
+    }
+  ],
+  "companies": [
+    {
+      "id": "comp_1",
+      "name": "Google",
+      "tier": "Tier 1 Tech",
+      "category": "Cloud & AI",
+      "logoUrl": "https://logo.clearbit.com/google.com"
+    },
+    {
+      "id": "comp_2",
+      "name": "OpenAI",
+      "tier": "AI Unicorn",
+      "category": "Artificial Intelligence",
+      "logoUrl": "https://logo.clearbit.com/openai.com"
+    }
+  ],
+  "jobRoles": [
+    {
+      "id": "job_1",
+      "companyId": "comp_1",
+      "roleId": "fullstack_developer",
+      "title": "Software Engineer L4 - Full Stack",
+      "minCgpa": 8,
+      "minExperienceYears": 0,
+      "salaryRange": "$140k - $180k",
+      "location": "Mountain View / Hybrid",
+      "status": "OPEN"
+    },
+    {
+      "id": "job_2",
+      "companyId": "comp_2",
+      "roleId": "ml_engineer",
+      "title": "Member of Technical Staff - ML",
+      "minCgpa": 8.5,
+      "minExperienceYears": 1,
+      "salaryRange": "$180k - $250k",
+      "location": "San Francisco, CA",
+      "status": "OPEN"
+    }
+  ],
+  "interviewAttempts": [],
+  "auditLogs": [
+    {
+      "id": "al_1785733050102_nnr",
+      "userId": "usr_101",
+      "action": "Role-Skill Alignment Evaluated",
+      "category": "ROLE_ALIGNMENT",
+      "actor": "Alex Johnson",
+      "details": "Target Role: Full Stack Developer. Alignment Score: 67/100. TF-IDF Similarity: 18.7%. Matched: 9, Missing: 2",
+      "timestamp": "2026-08-03 04:57:30"
+    },
+    {
+      "id": "al_1785733050097_w1k",
+      "userId": "usr_101",
+      "action": "Role-Skill Alignment Evaluated",
+      "category": "ROLE_ALIGNMENT",
+      "actor": "Alex Johnson",
+      "details": "Target Role: Full Stack Developer. Alignment Score: 67/100. TF-IDF Similarity: 18.7%. Matched: 9, Missing: 2",
+      "timestamp": "2026-08-03 04:57:30"
+    },
+    {
+      "id": "al_1785733049219_n0i",
+      "userId": "usr_101",
+      "action": "Skill Gap Intelligence Evaluated",
+      "category": "SKILL_GAP",
+      "actor": "Alex Johnson",
+      "details": "Target Role: Full Stack Developer. Readiness: 76%. Total Gaps: 4 (2 Critical).",
+      "timestamp": "2026-08-03 04:57:29"
+    },
+    {
+      "id": "al_1785733049106_jdc",
+      "userId": "usr_101",
+      "action": "Role-Skill Alignment Evaluated",
+      "category": "ROLE_ALIGNMENT",
+      "actor": "Alex Johnson",
+      "details": "Target Role: Full Stack Developer. Alignment Score: 67/100. TF-IDF Similarity: 18.7%. Matched: 9, Missing: 2",
+      "timestamp": "2026-08-03 04:57:29"
+    },
+    {
+      "id": "al_1785733048650_p17",
+      "userId": "usr_101",
+      "action": "Role-Skill Alignment Evaluated",
+      "category": "ROLE_ALIGNMENT",
+      "actor": "Alex Johnson",
+      "details": "Target Role: Full Stack Developer. Alignment Score: 67/100. TF-IDF Similarity: 18.7%. Matched: 9, Missing: 2",
+      "timestamp": "2026-08-03 04:57:28"
+    },
+    {
+      "id": "al_1785733048592_k72",
+      "userId": "usr_101",
+      "action": "Skill Gap Intelligence Evaluated",
+      "category": "SKILL_GAP",
+      "actor": "Alex Johnson",
+      "details": "Target Role: Full Stack Developer. Readiness: 76%. Total Gaps: 4 (2 Critical).",
+      "timestamp": "2026-08-03 04:57:28"
+    },
+    {
+      "id": "al_1785732594555_t1r",
+      "userId": "usr_101",
+      "action": "Career Readiness Index Calculated",
+      "category": "READINESS",
+      "actor": "Alex Johnson",
+      "details": "Overall Index: 66/100. Label: Emerging Talent (Targeted Upskilling Needed). Target Role: Full Stack AI Engineer.",
+      "timestamp": "2026-08-03 04:49:54"
+    },
+    {
+      "id": "al_1785732594513_172",
+      "userId": "usr_101",
+      "action": "Career Readiness Index Calculated",
+      "category": "READINESS",
+      "actor": "Alex Johnson",
+      "details": "Overall Index: 66/100. Label: Emerging Talent (Targeted Upskilling Needed). Target Role: Full Stack AI Engineer.",
+      "timestamp": "2026-08-03 04:49:54"
+    },
+    {
+      "id": "al_1785732555449_zmd",
+      "userId": "usr_101",
+      "action": "ML Placement Inference Executed",
+      "category": "ML_INFERENCE",
+      "actor": "Alex Johnson",
+      "details": "Model: Logistic Regression (v3.0.0-phase3). Readiness Band: High Placement Probability (Prob: 99.9%). Explanation Method: Tree-Based Feature Importance & Marginal Contribution",
+      "timestamp": "2026-08-03 04:49:15"
+    },
+    {
+      "id": "al_1785732555437_yp4",
+      "userId": "usr_101",
+      "action": "ML Placement Inference Executed",
+      "category": "ML_INFERENCE",
+      "actor": "Alex Johnson",
+      "details": "Model: Logistic Regression (v3.0.0-phase3). Readiness Band: High Placement Probability (Prob: 99.9%). Explanation Method: Tree-Based Feature Importance & Marginal Contribution",
+      "timestamp": "2026-08-03 04:49:15"
+    },
+    {
+      "id": "al_1785245083196_xxe",
+      "userId": "usr_101",
+      "action": "Career Readiness Index Calculated",
+      "category": "READINESS",
+      "actor": "Alex Johnson",
+      "details": "Overall Index: 66/100. Label: Emerging Talent (Targeted Upskilling Needed). Target Role: Full Stack AI Engineer.",
+      "timestamp": "2026-07-28 13:24:43"
+    },
+    {
+      "id": "al_1785245082185_ff5",
+      "userId": "usr_101",
+      "action": "Career Readiness Index Calculated",
+      "category": "READINESS",
+      "actor": "Alex Johnson",
+      "details": "Overall Index: 66/100. Label: Emerging Talent (Targeted Upskilling Needed). Target Role: Full Stack AI Engineer.",
+      "timestamp": "2026-07-28 13:24:42"
+    },
+    {
+      "id": "al_1785155601052_gr8",
+      "userId": "usr_101",
+      "action": "Career Readiness Index Calculated",
+      "category": "READINESS",
+      "actor": "Alex Johnson",
+      "details": "Overall Index: 66/100. Label: Emerging Talent (Targeted Upskilling Needed). Target Role: Full Stack AI Engineer.",
+      "timestamp": "2026-07-27 12:33:21"
+    },
+    {
+      "id": "al_1785155601042_ygn",
+      "userId": "usr_101",
+      "action": "Career Readiness Index Calculated",
+      "category": "READINESS",
+      "actor": "Alex Johnson",
+      "details": "Overall Index: 66/100. Label: Emerging Talent (Targeted Upskilling Needed). Target Role: Full Stack AI Engineer.",
+      "timestamp": "2026-07-27 12:33:21"
+    },
+    {
+      "id": "al_1785080216672_wl4",
+      "userId": "usr_101",
+      "action": "PostgreSQL Migration Applied",
+      "category": "MIGRATION_EXECUTE",
+      "actor": "System Admin",
+      "details": "Applied 0001_initial_schema.sql across 20 tables",
+      "timestamp": "2026-07-26 15:36:56"
+    },
+    {
+      "id": "al_1785079850555_e8u",
+      "userId": "usr_101",
+      "action": "PostgreSQL Migration Applied",
+      "category": "MIGRATION_EXECUTE",
+      "actor": "System Admin",
+      "details": "Applied 0001_initial_schema.sql across 20 tables",
+      "timestamp": "2026-07-26 15:30:50"
+    },
+    {
+      "id": "al_1785079835625_2q1",
+      "userId": "usr_101",
+      "action": "PostgreSQL Migration Applied",
+      "category": "MIGRATION_EXECUTE",
+      "actor": "System Admin",
+      "details": "Applied 0001_initial_schema.sql across 20 tables",
+      "timestamp": "2026-07-26 15:30:35"
+    },
+    {
+      "id": "al_1785079810070_qht",
+      "userId": "usr_101",
+      "action": "PostgreSQL Migration Applied",
+      "category": "MIGRATION_EXECUTE",
+      "actor": "System Admin",
+      "details": "Applied 0001_initial_schema.sql across 20 tables",
+      "timestamp": "2026-07-26 15:30:10"
+    },
+    {
+      "id": "al_1",
+      "userId": "usr_101",
+      "action": "ML Placement Inference Executed",
+      "category": "ML_INFERENCE",
+      "actor": "Alex Johnson",
+      "details": "Score: 88% (Confidence: 94%). Model: XGBoost-Ensemble v3.0.0",
+      "timestamp": "2026-07-26 12:00:00"
+    },
+    {
+      "id": "al_2",
+      "userId": "usr_101",
+      "action": "Resume Parsed & ATS Analyzed",
+      "category": "RESUME_PARSE",
+      "actor": "Alex Johnson",
+      "details": "ATS Score: 88/100. Extracted 22 impact verbs.",
+      "timestamp": "2026-07-26 11:30:00"
+    }
+  ]
+}

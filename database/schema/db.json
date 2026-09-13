@@ -1,0 +1,247 @@
+{
+  "users": [
+    {
+      "id": "usr_101",
+      "fullName": "Alex Johnson",
+      "email": "alex.johnson@university.edu",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "degree": "Bachelor of Technology",
+      "major": "Computer Science & AI",
+      "graduationYear": 2026,
+      "cgpa": 8.85,
+      "university": "Institute of Technology & Science",
+      "targetRole": "Full Stack AI Engineer",
+      "targetCompanyTypes": [
+        "Tier 1 Tech",
+        "AI Unicorns",
+        "Fintech Innovators"
+      ],
+      "expectedSalary": "₹18.0 - ₹24.0 LPA",
+      "bio": "Passionate student specializing in distributed cloud backend systems, React, Python, and Machine Learning models.",
+      "githubUrl": "https://github.com/alexjohnson",
+      "linkedinUrl": "https://linkedin.com/in/alexjohnson"
+    }
+  ],
+  "skills": [
+    {
+      "id": "s1",
+      "name": "React & TypeScript",
+      "category": "frontend",
+      "level": 9,
+      "requiredForTargetRole": 9,
+      "isCore": true
+    },
+    {
+      "id": "s2",
+      "name": "Node.js & Express",
+      "category": "backend",
+      "level": 8,
+      "requiredForTargetRole": 9,
+      "isCore": true
+    },
+    {
+      "id": "s3",
+      "name": "Python & FastAPI",
+      "category": "backend",
+      "level": 9,
+      "requiredForTargetRole": 8,
+      "isCore": true
+    },
+    {
+      "id": "s4",
+      "name": "PostgreSQL & Drizzle",
+      "category": "database",
+      "level": 7,
+      "requiredForTargetRole": 8,
+      "isCore": true
+    },
+    {
+      "id": "s5",
+      "name": "Machine Learning (Scikit-Learn/XGBoost)",
+      "category": "ml_ai",
+      "level": 6,
+      "requiredForTargetRole": 8,
+      "isCore": true
+    },
+    {
+      "id": "s6",
+      "name": "System Design & Distributed Systems",
+      "category": "backend",
+      "level": 5,
+      "requiredForTargetRole": 8,
+      "isCore": true
+    },
+    {
+      "id": "s7",
+      "name": "Docker & Kubernetes",
+      "category": "cloud_devops",
+      "level": 6,
+      "requiredForTargetRole": 7,
+      "isCore": false
+    },
+    {
+      "id": "s8",
+      "name": "Redis Caching & PubSub",
+      "category": "database",
+      "level": 4,
+      "requiredForTargetRole": 7,
+      "isCore": false
+    },
+    {
+      "id": "s9",
+      "name": "Technical Communication",
+      "category": "soft_skills",
+      "level": 8,
+      "requiredForTargetRole": 8,
+      "isCore": true
+    },
+    {
+      "id": "s10",
+      "name": "Problem Solving & Algorithms",
+      "category": "soft_skills",
+      "level": 8,
+      "requiredForTargetRole": 9,
+      "isCore": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_1",
+      "name": "CareerPilot AI Operating System",
+      "category": "AI & Full Stack",
+      "priority": "high",
+      "description": "Intelligent career intelligence platform with placement readiness ML prediction, skill gap analyzer, and interactive 2D core.",
+      "techStack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Express",
+        "Gemini AI"
+      ],
+      "githubUrl": "https://github.com/alexjohnson/careerpilot-ai",
+      "liveUrl": "https://careerpilot.dev",
+      "progress": 92,
+      "teamMembers": [
+        {
+          "name": "Alex Johnson",
+          "role": "Lead Architect & ML",
+          "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80"
+        },
+        {
+          "name": "Sarah Chen",
+          "role": "Full Stack Engineer",
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&auto=format&fit=crop&q=80"
+        }
+      ],
+      "budget": "$5,000 / $5,000",
+      "timelineDeadline": "Q4 2026",
+      "createdAt": "2026-07-01"
+    },
+    {
+      "id": "proj_2",
+      "name": "Distributed Cloud Log Engine",
+      "category": "Backend & Infrastructure",
+      "priority": "medium",
+      "description": "High-throughput asynchronous logging framework with real-time SSE streaming and disk buffer flush controls.",
+      "techStack": [
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "Redis",
+        "Express"
+      ],
+      "githubUrl": "https://github.com/alexjohnson/cloud-log-engine",
+      "progress": 78,
+      "teamMembers": [
+        {
+          "name": "Alex Johnson",
+          "role": "Backend Lead",
+          "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80"
+        }
+      ],
+      "budget": "$2,500",
+      "timelineDeadline": "Q3 2026",
+      "createdAt": "2026-06-15"
+    }
+  ],
+  "resumeAnalyses": [
+    {
+      "atsScore": 75,
+      "overallQuality": "Good",
+      "wordCount": 39,
+      "impactVerbCount": 2,
+      "quantifiedAchievementsScore": 46,
+      "strengths": [
+        "Rich technical skills footprint extracted (7 verified tech stack items).",
+        "Good data quantification with 2 measurable metric outcomes (e.g. %, speedups, dollar impact)."
+      ],
+      "improvements": [
+        "Use strong action verbs (e.g. 'Engineered', 'Architected', 'Optimized') at the start of bullet points.",
+        "Resume word count is low (39 words). Expand on project architecture, key technical achievements, and roles."
+      ],
+      "missingKeywords": [
+        "Kubernetes",
+        "REST API",
+        "CI/CD",
+        "System Design",
+        "Git"
+      ],
+      "suggestedBulletPoints": [
+        "Engineered high-throughput cloud microservices using Node.js and TypeScript handling 50,000+ daily requests.",
+        "Architected relational database schemas with PostgreSQL and Drizzle ORM reducing query latency by 35%."
+      ],
+      "id": "ra_1785076171572",
+      "timestamp": "2026-07-26T14:29:31.572Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "action": "Resume Processed by Resume Intelligence Engine",
+      "category": "RESUME_PARSE",
+      "actor": "Alex Johnson",
+      "details": "Parsed resume.pdf (39 words). ATS Score: 75/100. Extracted 2 sections.",
+      "id": "al_1785076171573",
+      "timestamp": "2026-07-26 14:29:31"
+    },
+    {
+      "action": "Resume Analyzed for ATS",
+      "category": "RESUME_PARSE",
+      "actor": "Alex Johnson",
+      "details": "ATS Score: 75%. Quality: Good",
+      "id": "al_1785076171573",
+      "timestamp": "2026-07-26 14:29:31"
+    },
+    {
+      "action": "ML Placement Inference Executed",
+      "category": "ML_INFERENCE",
+      "actor": "Alex Johnson",
+      "details": "Model: Logistic Regression (v3.0.0-phase3). Readiness Band: High Placement Probability (Prob: 99.8%)",
+      "id": "al_1785075834767",
+      "timestamp": "2026-07-26 14:23:54"
+    },
+    {
+      "action": "XGBoost ML Placement Inference Executed",
+      "category": "ML_INFERENCE",
+      "actor": "Alex Johnson",
+      "details": "Calculated Readiness Score: 86% via XGBoost Tree Ensemble",
+      "id": "al_1785069137202",
+      "timestamp": "2026-07-26 12:32:17"
+    },
+    {
+      "id": "al_1",
+      "action": "ML Placement Inference Executed",
+      "category": "ML_INFERENCE",
+      "actor": "Alex Johnson",
+      "timestamp": "2026-07-24 22:30:12",
+      "details": "Score: 87.4% (Confidence: 92.1%). Model: XGBoost-Ensemble v2.4.1"
+    },
+    {
+      "id": "al_2",
+      "action": "Resume Parsed & ATS Analyzed",
+      "category": "RESUME_PARSE",
+      "actor": "Alex Johnson",
+      "timestamp": "2026-07-24 21:15:00",
+      "details": "ATS Score: 88/100. Extracted 22 impact verbs."
+    }
+  ]
+}

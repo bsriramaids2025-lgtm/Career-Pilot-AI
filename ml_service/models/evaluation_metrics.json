@@ -1,0 +1,166 @@
+{
+  "Logistic Regression": {
+    "train": {
+      "accuracy": 0.9657,
+      "precision": 0.9695,
+      "recall": 0.978,
+      "f1_score": 0.9737,
+      "roc_auc": 0.9938,
+      "confusion_matrix": {
+        "tp": 445,
+        "fp": 14,
+        "tn": 231,
+        "fn": 10
+      }
+    },
+    "validation": {
+      "accuracy": 0.96,
+      "precision": 0.963,
+      "recall": 0.9811,
+      "f1_score": 0.972,
+      "roc_auc": 0.9959,
+      "confusion_matrix": {
+        "tp": 104,
+        "fp": 4,
+        "tn": 40,
+        "fn": 2
+      }
+    },
+    "test": {
+      "accuracy": 0.94,
+      "precision": 0.9346,
+      "recall": 0.9804,
+      "f1_score": 0.9569,
+      "roc_auc": 0.9901,
+      "confusion_matrix": {
+        "tp": 100,
+        "fp": 7,
+        "tn": 41,
+        "fn": 2
+      }
+    }
+  },
+  "Random Forest Classifier": {
+    "train": {
+      "accuracy": 0.9743,
+      "precision": 0.9781,
+      "recall": 0.9824,
+      "f1_score": 0.9803,
+      "roc_auc": 0.9985,
+      "confusion_matrix": {
+        "tp": 447,
+        "fp": 10,
+        "tn": 235,
+        "fn": 8
+      }
+    },
+    "validation": {
+      "accuracy": 0.9267,
+      "precision": 0.9279,
+      "recall": 0.9717,
+      "f1_score": 0.9493,
+      "roc_auc": 0.9821,
+      "confusion_matrix": {
+        "tp": 103,
+        "fp": 8,
+        "tn": 36,
+        "fn": 3
+      }
+    },
+    "test": {
+      "accuracy": 0.9133,
+      "precision": 0.9406,
+      "recall": 0.9314,
+      "f1_score": 0.936,
+      "roc_auc": 0.9733,
+      "confusion_matrix": {
+        "tp": 95,
+        "fp": 6,
+        "tn": 42,
+        "fn": 7
+      }
+    }
+  },
+  "Gradient Boosted Trees": {
+    "train": {
+      "accuracy": 0.9086,
+      "precision": 0.8796,
+      "recall": 0.9956,
+      "f1_score": 0.934,
+      "roc_auc": 0.9859,
+      "confusion_matrix": {
+        "tp": 453,
+        "fp": 62,
+        "tn": 183,
+        "fn": 2
+      }
+    },
+    "validation": {
+      "accuracy": 0.88,
+      "precision": 0.8607,
+      "recall": 0.9906,
+      "f1_score": 0.9211,
+      "roc_auc": 0.9683,
+      "confusion_matrix": {
+        "tp": 105,
+        "fp": 17,
+        "tn": 27,
+        "fn": 1
+      }
+    },
+    "test": {
+      "accuracy": 0.86,
+      "precision": 0.8462,
+      "recall": 0.9706,
+      "f1_score": 0.9041,
+      "roc_auc": 0.9692,
+      "confusion_matrix": {
+        "tp": 99,
+        "fp": 18,
+        "tn": 30,
+        "fn": 3
+      }
+    }
+  },
+  "MLP Neural Network": {
+    "train": {
+      "accuracy": 0.9429,
+      "precision": 0.9837,
+      "recall": 0.9275,
+      "f1_score": 0.9548,
+      "roc_auc": 0.9577,
+      "confusion_matrix": {
+        "tp": 422,
+        "fp": 7,
+        "tn": 238,
+        "fn": 33
+      }
+    },
+    "validation": {
+      "accuracy": 0.9333,
+      "precision": 0.98,
+      "recall": 0.9245,
+      "f1_score": 0.9515,
+      "roc_auc": 0.9421,
+      "confusion_matrix": {
+        "tp": 98,
+        "fp": 2,
+        "tn": 42,
+        "fn": 8
+      }
+    },
+    "test": {
+      "accuracy": 0.9467,
+      "precision": 0.9608,
+      "recall": 0.9608,
+      "f1_score": 0.9608,
+      "roc_auc": 0.9028,
+      "confusion_matrix": {
+        "tp": 98,
+        "fp": 4,
+        "tn": 44,
+        "fn": 4
+      }
+    }
+  }
+}

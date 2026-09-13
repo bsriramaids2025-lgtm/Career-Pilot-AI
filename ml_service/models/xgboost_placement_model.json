@@ -1,0 +1,214 @@
+{
+  "model_name": "xgboost-placement-ensemble",
+  "model_version": "v2.4.1-xgboost-ensemble",
+  "objective": "binary:logistic",
+  "base_score": 0.5,
+  "features": [
+    {
+      "id": "cgpa",
+      "name": "CGPA",
+      "baseline": 8.0,
+      "weight": 0.28
+    },
+    {
+      "id": "dsa_level",
+      "name": "Data Structures & Algorithms",
+      "baseline": 6.0,
+      "weight": 0.22
+    },
+    {
+      "id": "system_design_level",
+      "name": "System Design",
+      "baseline": 5.0,
+      "weight": 0.18
+    },
+    {
+      "id": "project_count",
+      "name": "Production Projects",
+      "baseline": 2.0,
+      "weight": 0.12
+    },
+    {
+      "id": "internship_months",
+      "name": "Internship Experience (Months)",
+      "baseline": 3.0,
+      "weight": 0.1
+    },
+    {
+      "id": "target_role_match",
+      "name": "Target Role Match Score",
+      "baseline": 70.0,
+      "weight": 0.1
+    }
+  ],
+  "trees": [
+    {
+      "tree_id": 0,
+      "nodes": [
+        {
+          "node_id": 0,
+          "feature": "cgpa",
+          "threshold": 8.2,
+          "left": 1,
+          "right": 2
+        },
+        {
+          "node_id": 1,
+          "feature": "dsa_level",
+          "threshold": 7.0,
+          "left": 3,
+          "right": 4
+        },
+        {
+          "node_id": 2,
+          "feature": "system_design_level",
+          "threshold": 6.0,
+          "left": 5,
+          "right": 6
+        },
+        {
+          "node_id": 3,
+          "leaf": -0.45
+        },
+        {
+          "node_id": 4,
+          "leaf": 0.25
+        },
+        {
+          "node_id": 5,
+          "leaf": 0.35
+        },
+        {
+          "node_id": 6,
+          "leaf": 0.85
+        }
+      ]
+    },
+    {
+      "tree_id": 1,
+      "nodes": [
+        {
+          "node_id": 0,
+          "feature": "system_design_level",
+          "threshold": 7.0,
+          "left": 1,
+          "right": 2
+        },
+        {
+          "node_id": 1,
+          "feature": "project_count",
+          "threshold": 2.0,
+          "left": 3,
+          "right": 4
+        },
+        {
+          "node_id": 2,
+          "feature": "internship_months",
+          "threshold": 3.0,
+          "left": 5,
+          "right": 6
+        },
+        {
+          "node_id": 3,
+          "leaf": -0.3
+        },
+        {
+          "node_id": 4,
+          "leaf": 0.15
+        },
+        {
+          "node_id": 5,
+          "leaf": 0.4
+        },
+        {
+          "node_id": 6,
+          "leaf": 0.7
+        }
+      ]
+    },
+    {
+      "tree_id": 2,
+      "nodes": [
+        {
+          "node_id": 0,
+          "feature": "target_role_match",
+          "threshold": 75.0,
+          "left": 1,
+          "right": 2
+        },
+        {
+          "node_id": 1,
+          "feature": "cgpa",
+          "threshold": 7.5,
+          "left": 3,
+          "right": 4
+        },
+        {
+          "node_id": 2,
+          "feature": "dsa_level",
+          "threshold": 8.0,
+          "left": 5,
+          "right": 6
+        },
+        {
+          "node_id": 3,
+          "leaf": -0.5
+        },
+        {
+          "node_id": 4,
+          "leaf": 0.1
+        },
+        {
+          "node_id": 5,
+          "leaf": 0.3
+        },
+        {
+          "node_id": 6,
+          "leaf": 0.65
+        }
+      ]
+    },
+    {
+      "tree_id": 3,
+      "nodes": [
+        {
+          "node_id": 0,
+          "feature": "dsa_level",
+          "threshold": 6.0,
+          "left": 1,
+          "right": 2
+        },
+        {
+          "node_id": 1,
+          "feature": "project_count",
+          "threshold": 1.0,
+          "left": 3,
+          "right": 4
+        },
+        {
+          "node_id": 2,
+          "feature": "system_design_level",
+          "threshold": 8.0,
+          "left": 5,
+          "right": 6
+        },
+        {
+          "node_id": 3,
+          "leaf": -0.4
+        },
+        {
+          "node_id": 4,
+          "leaf": 0.05
+        },
+        {
+          "node_id": 5,
+          "leaf": 0.2
+        },
+        {
+          "node_id": 6,
+          "leaf": 0.55
+        }
+      ]
+    }
+  ]
+}

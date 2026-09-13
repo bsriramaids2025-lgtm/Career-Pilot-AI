@@ -1,0 +1,32 @@
+{
+  "raw_features": [
+    "cgpa",
+    "dsa_level",
+    "system_design_level",
+    "project_count",
+    "internship_months",
+    "target_role_match"
+  ],
+  "engineered_features": [
+    "cgpa",
+    "dsa_level",
+    "system_design_level",
+    "project_count",
+    "internship_months",
+    "target_role_match",
+    "dsa_cgpa_interaction",
+    "experience_score",
+    "overall_skill_avg"
+  ],
+  "feature_descriptions": {
+    "cgpa": "Cumulative Grade Point Average (0-10)",
+    "dsa_level": "Data Structures & Algorithms Proficiency Level (0-10)",
+    "system_design_level": "System Design Architecture Competency (0-10)",
+    "project_count": "Number of Production Full Stack/AI Projects Completed",
+    "internship_months": "Months of Professional Tech Internship Experience",
+    "target_role_match": "Target Role Skill Alignment Percentage (0-100)",
+    "dsa_cgpa_interaction": "Interaction product term of CGPA and DSA Proficiency",
+    "experience_score": "Weighted sum of projects and internship experience",
+    "overall_skill_avg": "Average of core technical skills"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "raw_feature_names": [
+    "cgpa",
+    "dsa_level",
+    "system_design_level",
+    "project_count",
+    "internship_months",
+    "target_role_match"
+  ],
+  "engineered_feature_names": [
+    "cgpa",
+    "dsa_level",
+    "system_design_level",
+    "project_count",
+    "internship_months",
+    "target_role_match",
+    "dsa_cgpa_interaction",
+    "experience_score",
+    "overall_skill_avg"
+  ],
+  "scaling_params": {
+    "cgpa": {
+      "mean": 7.645157142857146,
+      "std": 1.23542235849832
+    },
+    "dsa_level": {
+      "mean": 5.907428571428569,
+      "std": 2.272230298762043
+    },
+    "system_design_level": {
+      "mean": 5.166428571428569,
+      "std": 2.465615272800967
+    },
+    "project_count": {
+      "mean": 2.8971428571428572,
+      "std": 2.0215249850808372
+    },
+    "internship_months": {
+      "mean": 4.208571428571428,
+      "std": 4.400900649936575
+    },
+    "target_role_match": {
+      "mean": 67.99314285714289,
+      "std": 16.166886222227475
+    },
+    "dsa_cgpa_interaction": {
+      "mean": 45.22377428571432,
+      "std": 19.068213322712793
+    },
+    "experience_score": {
+      "mean": 8.554285714285715,
+      "std": 5.3660223553734205
+    },
+    "overall_skill_avg": {
+      "mean": 5.536928571428576,
+      "std": 1.6945513086817698
+    }
+  }
+}
