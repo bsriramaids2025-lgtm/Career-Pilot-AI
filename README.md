@@ -1,61 +1,109 @@
 # Career Pilot AI
 
-An AI-powered career application built as a hands-on software and Generative AI project.
+An AI-powered career guidance and placement-readiness application built with React, TypeScript, Express, and Google's Gemini API.
 
-**Project status:** In development
+**Status:** Active development
 
 ## Overview
 
-Career Pilot AI brings together application development and AI-assisted career workflows. The project includes frontend and backend components, an ML service, and a database schema. The Gemini API is integrated for Generative AI functionality.
+Career Pilot AI helps students explore career paths, understand skill gaps, prepare for interviews, and plan project-based learning. The application includes a dashboard, resume analysis, skill intelligence, career predictions, interview preparation, project recommendations, profile settings, and an AI career assistant.
 
-## Confirmed technology
+## Verified technology stack
 
+### Frontend
+- React 19
 - TypeScript
-- Google Gemini API
+- Vite
+- Tailwind CSS 4
+- Lucide React
+- Recharts
+- Motion
 
-The exact frontend framework, backend framework, machine-learning libraries, and database engine are not yet documented here. They will be added after verification from the source code.
+### Backend
+- Node.js
+- Express 4
+- TypeScript
+- Multer for file uploads
+
+### Generative AI
+- Google Gemini API via `@google/genai`
+
+### Application logic and storage
+- TypeScript weighted skill-matching engine for career recommendations
+- JSON file-based persistence for user and profile records
+- Browser localStorage for selected client-side application state
+
+> Note: The repository includes Drizzle ORM as a dependency, but the inspected server persistence path currently reads and writes a JSON file. Do not assume a SQL database is configured.
+
+## Features visible in the codebase
+
+- Career dashboard and career profile views
+- Resume analysis interface
+- Skill intelligence and skill-gap analysis
+- Weighted skill-to-career matching
+- Career roadmap and project recommendations
+- Interview preparation interface
+- Gemini-powered AI career assistant
+- User registration and login routes
+- Resume file upload and parsing support
 
 ## Run locally
 
 ### Prerequisites
-
 - Node.js
 - npm
+- A Google Gemini API key
 
 ### Setup
 
-1. Clone this repository:
+1. Clone the repository:
    ```bash
    git clone https://github.com/bsriramaids2025-lgtm/Career-Pilot-AI.git
    cd Career-Pilot-AI
    ```
+
 2. Install dependencies:
    ```bash
    npm install
    ```
-3. Create a `.env.local` file in the project root and add your Gemini API key:
+
+3. Create a `.env` file in the project root:
    ```env
    GEMINI_API_KEY=your_gemini_api_key
+   JWT_SECRET=replace_with_a_long_random_secret
    ```
+
 4. Start the development server:
    ```bash
    npm run dev
    ```
 
-Never commit real API keys or other secrets. Keep `.env.local` out of version control.
+5. Open the local URL printed by the development server.
 
-## Google AI Studio
+Never commit API keys, JWT secrets, or other credentials. Keep local environment files out of version control.
 
-[Open the project in Google AI Studio](https://ai.studio/apps/0e74b6ac-f126-4585-a5ac-ea235ce18189)
+## Build
 
-## Current documentation gaps
+```bash
+npm run build
+```
 
-- Add screenshots or a short demo.
-- Document the exact frontend and backend frameworks.
-- Document the ML service, models, and libraries.
-- Document the database engine and schema.
-- Add verified features and example workflows.
-- Add a deployment link if one is publicly available.
+## Project structure
+
+- `src/components/` - React interface components
+- `src/context/` - application context providers
+- `src/ml/engine.ts` - weighted career skill-matching logic
+- `src/App.tsx` - main application composition and state
+- `server.ts` - Express server and API routes
+- `database/schema/` - JSON persistence location used by the server
+
+## Roadmap for project documentation
+
+- Add application screenshots and a short demo video.
+- Document Gemini prompts and API workflows.
+- Add API endpoint documentation.
+- Add automated tests and CI checks.
+- Document deployment configuration and a verified live demo URL.
 
 ## Author
 
